@@ -1,0 +1,6 @@
+{
+  "name": "CI",
+  "description": "Continuous integration workflow for im-guinea-pig-org repositories.",
+  "iconName": "octicon workflow",
+  "categories": ["CI"]
+}
